@@ -1,0 +1,5 @@
+- [x] Fix use statement in routes/web.php to use App\Models\Book;
+- [x] Add protected $table = 'book_cate'; in app/Models/BookCate.php
+- [x] Update books migration to reference 'book_cate' instead of 'book_categories'
+- [x] Add seeding for BookCategory in database/seeders/DatabaseSeeder.php
+- [x] Run migrations and seed to ensure categories exist

@@ -1,0 +1,35 @@
+<?php
+
+namespace Database\Seeders;
+
+use App\Models\User;
+use App\Models\BookCategory;
+use App\Models\Member;
+use Illuminate\Database\Console\Seeds\WithoutModelEvents;
+use Illuminate\Database\Seeder;
+
+class DatabaseSeeder extends Seeder
+{
+    use WithoutModelEvents;
+
+    /**
+     * Seed the application's database.
+     */
+    public function run(): void
+    {
+        // User::factory(10)->create();
+
+        User::factory()->create([
+            'name' => 'Test User',
+            'email' => 'test@example.com',
+        ]);
+
+        // Seed book categories
+        BookCategory::create(['name' => 'Fiction']);
+        BookCategory::create(['name' => 'Non-Fiction']);
+        BookCategory::create(['name' => 'Science']);
+        BookCategory::create(['name' => 'History']);
+        BookCategory::create(['name' => 'Biography']);
+
+    }
+}
